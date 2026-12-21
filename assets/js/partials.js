@@ -149,7 +149,7 @@
     normalizeLinks(document);
     fixLanguageSwitch(document);
     markCurrentNav(document);
-  }).catch(function () {
-    // Fallback: keep page content usable if partial loading fails.
+  }).catch(function (error) {
+    console.error('Failed to initialize the site header and footer.', error);
   });
 })();
